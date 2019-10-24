@@ -3,21 +3,29 @@ Welcome to the cute wiki!
 # current state
 ## can
 
-TABL can be edited 
-
-field layout can be defined
-
-data can be saved
+- TABL can be edited 
+- field layout can be defined
+- data can be saved
+- authorizations are checked (S_TABU_DIS and S_TABU_NAM)
+- user friendly report for edit and show
 
 ## cannot
-
-not possible to edit VIEW 
-
-no check for duplicate keys
+- not possible to edit VIEW 
+- no check for duplicate keys
 
 # Log
 
 ## 24.10.2019
+
+### authorization
+- authorization S_TABU_DIS (SM30 authority group) will be checked
+- authorization S_TABU_NAM (table name) will be checked
+- helper class zcl_cute_authorization
+
+## transaction ZCUTE
+- created a user friendly transaction with real dynpro for displaying and maintaining tables
+
+## 23.10.2019
 
 ### source type information
 gather some information on TABL and VIEW
