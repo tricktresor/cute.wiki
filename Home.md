@@ -8,12 +8,27 @@ Welcome to the cute wiki!
 - data can be saved
 - authorizations are checked (S_TABU_DIS and S_TABU_NAM)
 - user friendly report for edit and show
+- check key values in table 
 
 ## cannot
 - not possible to edit VIEW 
 - no check for duplicate keys
+- check existing key values on database (when only parts of the table might be selected)
 
 # Log
+
+## 25.10.2019
+
+### refactoring
+- some changes in main class
+
+### documentation
+- added documentation display in docking container (see https://github.com/tricktresor/dodo)
+
+### changed entries
+- changed entries are marked with yellow
+- inserted entries are marked with green
+- todo: deleted entries must be collected for further deletion on database
 
 ## 24.10.2019
 
