@@ -30,6 +30,15 @@ Welcome to the cute wiki!
 - inserted entries are marked with green
 - todo: deleted entries must be collected for further deletion on database
 
+## 07.11.2019
+
+### selection screen
+- selection screen will be displayed before calling editor
+- dynamic selections implemented using FREE_SELECTIONS_DIALOG
+
+### test table ZCUTE_TEST
+- added some data elements for $cute to have a proper description in selection screen
+
 ## 24.10.2019
 
 ### authorization
