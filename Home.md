@@ -9,6 +9,7 @@ Welcome to the cute wiki!
 - authorizations are checked (S_TABU_DIS and S_TABU_NAM)
 - user friendly report for edit and show
 - check key values in table 
+- selection screen will be displayed before editing
 
 ## cannot
 - not possible to edit VIEW 
